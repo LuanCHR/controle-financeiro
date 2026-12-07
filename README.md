@@ -10,11 +10,11 @@
 ![Plotly](https://img.shields.io/badge/Plotly-6.0%2B-3F4F75?logo=plotly&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-3-003B57?logo=sqlite&logoColor=white)
 ![pytest](https://img.shields.io/badge/testes-88%20passando-0A9EDC?logo=pytest&logoColor=white)
-[![CI](https://github.com/SEU-USUARIO/controle-financeiro/actions/workflows/tests.yml/badge.svg)](https://github.com/SEU-USUARIO/controle-financeiro/actions)
+[![CI](https://github.com/LuanCHR/controle-financeiro/actions/workflows/tests.yml/badge.svg)](https://github.com/LuanCHR/controle-financeiro/actions)
 ![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-green)
 
-<!-- Depois de publicar no Streamlit Cloud, descomente a linha abaixo e troque SEU-APP: -->
-<!-- **[Ver demo online](https://SEU-APP.streamlit.app)** -->
+
+ **[Ver demo online](https://controle-financeiro-chr.streamlit.app)** 
 
 ![Dashboard, visão geral](docs/screenshots/dashboard-visao-geral.png)
 
@@ -179,7 +179,7 @@ Requer **Python 3.11 ou superior**.
 **1. Clone e entre na pasta**
 
 ```bash
-git clone https://github.com/SEU-USUARIO/controle-financeiro.git
+git clone https://github.com/LuanCHR/controle-financeiro.git
 cd controle-financeiro
 ```
 
@@ -282,10 +282,10 @@ controle-financeiro/
 
 ## Autor
 
-**Luan**, estudante de tecnologia da informação.
+**Luan Christian**, estudante de tecnologia da informação.
 
-- LinkedIn: [SEU-LINKEDIN](https://www.linkedin.com/in/SEU-LINKEDIN)
-- GitHub: [SEU-USUARIO](https://github.com/SEU-USUARIO)
+- LinkedIn: [linkedin.com/in/luan-christian-silva](https://www.linkedin.com/in/luan-christian-silva)
+- GitHub: [github.com/LuanCHR](https://github.com/LuanCHR)
 
 ## Licença
 
