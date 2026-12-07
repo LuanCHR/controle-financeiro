@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Banco de dados local (cada pessoa gera o seu com `python -m finance.seed`)
+data/
+*.db
+
+# Editor / SO
+.vscode/
+.idea/
+.DS_Store

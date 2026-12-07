@@ -1,0 +1,169 @@
+/* Controle Financeiro: identidade visual
+ *
+ * Tipografia: Bitter (títulos e valores, remete a livro-caixa) + DM Sans (interface).
+ * Cores:      papel #F5F6F8, painel #FFFFFF, tinta #14181F, linha #E3E6EB.
+ *             Azul = receitas, laranja = despesas (as mesmas cores dos gráficos).
+ * Estrutura:  painéis planos de uma só borda, sem sombras nem gradientes; os
+ *             totais ficam numa faixa única dividida por linhas finas.
+ *
+ * Os painéis são `st.container(key="panel_...")`: o Streamlit gera a classe
+ * estável `st-key-panel_...`, por isso o CSS não depende de nomes internos.
+ */
+
+@import url("https://fonts.googleapis.com/css2?family=Bitter:wght@500;600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap");
+
+:root {
+  --paper: #f5f6f8;
+  --surface: #ffffff;
+  --ink: #14181f;
+  --muted: #5b6573;
+  --rule: #e3e6eb;
+  --income: #257de0;
+  --expense: #f47230;
+  --good: #0b7a4b;
+  --bad: #b42318;
+  --display: "Bitter", Georgia, "Times New Roman", serif;
+  --ui: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+/* ---- Tipografia base ---------------------------------------------------- */
+html,
+body,
+.stApp,
+.stApp button,
+.stApp input,
+.stApp textarea,
+.stApp select,
+.stApp label,
+.stApp p,
+.stApp [data-baseweb] {
+  font-family: var(--ui) !important;
+}
+
+.stApp h1 {
+  font-family: var(--display) !important;
+  font-weight: 600;
+  font-size: 2rem;
+  letter-spacing: -0.01em;
+  line-height: 1.15;
+  padding: 0 0 0.15rem;
+  color: var(--ink);
+}
+
+.stApp button[role="tab"] p {
+  font-weight: 500;
+}
+
+/* ---- Estrutura da página ------------------------------------------------ */
+[data-testid="stHeader"] {
+  background: var(--paper);
+  border-bottom: 1px solid var(--rule);
+}
+
+[data-testid="stMainBlockContainer"] {
+  max-width: 1240px;
+  padding-top: 5.2rem;
+  padding-bottom: 4rem;
+}
+
+.stApp .page-sub {
+  margin: 0 0 0.6rem;
+  color: var(--muted);
+  font-size: 1.02rem;
+  max-width: 64ch;
+}
+
+/* ---- Painéis ------------------------------------------------------------ */
+[class*="st-key-panel"] {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  padding: 1.15rem 1.35rem 1rem;
+}
+
+.stApp .panel-title {
+  margin: 0;
+  font-weight: 600;
+  font-size: 1.02rem;
+  color: var(--ink);
+}
+
+.stApp .panel-note {
+  margin: 0.15rem 0 0;
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+
+/* ---- Faixa de totais ---------------------------------------------------- */
+.stApp .strip {
+  display: grid;
+  margin-bottom: 1rem;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.cell {
+  padding: 1.05rem 1.35rem 1.1rem;
+  border-left: 1px solid var(--rule);
+  min-width: 0;
+}
+
+.cell:first-child {
+  border-left: 0;
+}
+
+.cell-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.swatch {
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 2px;
+  flex: none;
+}
+
+.cell-value {
+  margin-top: 0.35rem;
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: clamp(1.4rem, 2.1vw, 1.85rem);
+  line-height: 1.2;
+  color: var(--ink);
+  font-variant-numeric: lining-nums tabular-nums;
+  white-space: nowrap;
+}
+
+.cell-note {
+  margin-top: 0.2rem;
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+
+.cell-note.good {
+  color: var(--good);
+}
+
+.cell-note.bad {
+  color: var(--bad);
+}
+
+@media (max-width: 900px) {
+  .strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .cell:nth-child(3) {
+    border-left: 0;
+  }
+  .cell:nth-child(n + 3) {
+    border-top: 1px solid var(--rule);
+  }
+}
