@@ -1,6 +1,7 @@
 /* Controle Financeiro: identidade visual
  *
- * Tipografia: Bitter (títulos e valores, remete a livro-caixa) + DM Sans (interface).
+ * Tipografia: Bitter (títulos e valores, remete a livro-caixa) + DM Sans (interface),
+ *             hospedadas em static/fonts (licença OFL), sem depender de CDN.
  * Cores:      papel #F5F6F8, painel #FFFFFF, tinta #14181F, linha #E3E6EB.
  *             Azul = receitas, laranja = despesas (as mesmas cores dos gráficos).
  * Estrutura:  painéis planos de uma só borda, sem sombras nem gradientes; os
@@ -10,7 +11,21 @@
  * estável `st-key-panel_...`, por isso o CSS não depende de nomes internos.
  */
 
-@import url("https://fonts.googleapis.com/css2?family=Bitter:wght@500;600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap");
+@font-face {
+  font-family: "Bitter Web";
+  src: url("/app/static/fonts/Bitter.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DM Sans Web";
+  src: url("/app/static/fonts/DMSans.ttf") format("truetype");
+  font-weight: 100 1000;
+  font-style: normal;
+  font-display: swap;
+}
 
 :root {
   --paper: #f5f6f8;
@@ -22,8 +37,8 @@
   --expense: #f47230;
   --good: #0b7a4b;
   --bad: #b42318;
-  --display: "Bitter", Georgia, "Times New Roman", serif;
-  --ui: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --display: "Bitter Web", "Bitter", Georgia, "Times New Roman", serif;
+  --ui: "DM Sans Web", "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
 /* ---- Tipografia base ---------------------------------------------------- */

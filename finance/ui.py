@@ -93,7 +93,7 @@ def show_flash() -> None:
 def empty_state(conn: sqlite3.Connection) -> None:
     """Tela inicial quando ainda não há transações."""
     st.info(
-        "Ainda não há transações. Cadastre categorias e transações pelo menu ao lado, "
+        "Ainda não há transações. Cadastre categorias e transações pelo menu no topo, "
         "ou carregue um conjunto de dados de exemplo para explorar o app."
     )
     st.caption("Carregar os dados de exemplo substitui categorias e orçamentos atuais.")

@@ -13,5 +13,8 @@ dataframeHeaderTextColor = "#5B6573"
 [client]
 toolbarMode = "viewer"
 
+[server]
+enableStaticServing = true
+
 [browser]
 gatherUsageStats = false

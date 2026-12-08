@@ -19,7 +19,7 @@ import plotly.graph_objects as go
 
 from finance import formatting as fmt
 
-FONT = '"DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif'
+FONT = '"DM Sans Web", "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif'
 
 INK = "#191919"  # texto principal
 MUTED = "#666666"  # eixos, legenda, textos secundários
